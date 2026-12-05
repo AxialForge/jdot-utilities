@@ -1,13 +1,10 @@
-<div align="center">
-  <img src="src/renderer/assets/wordmark.png" alt="Jdot Utilities" width="280">
+# Jdot Utilities
 
-  ### Local file utilities — conversion, PDF tools, and more.
-  **No cloud. No account. No upload. Your files never leave your computer.**
+<img src="docs/images/icon.png" width="96" align="right" alt="Jdot Utilities icon">
 
-  <sub>A single Windows app that bundles many file utilities behind one clean, offline interface.</sub>
-</div>
+Jdot Utilities is **a single Windows app that bundles local file utilities**: conversion, PDF tools and more, behind one clean, offline interface. No cloud, no account, no upload. Your files never leave your computer.
 
----
+**[Website](https://axialforge.github.io/jdot-utilities/)** · **[Download the latest version](https://github.com/AxialForge/jdot-utilities/releases/latest)** · [Releases](https://github.com/AxialForge/jdot-utilities/releases)
 
 ## What is it?
 
